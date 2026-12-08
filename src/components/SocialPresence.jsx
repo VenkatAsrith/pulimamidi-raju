@@ -1,10 +1,10 @@
 import { SOCIAL_CHANNELS } from '../data/profileData';
-import { FacebookIcon, NewsIcon, YouTubeIcon } from './Icons';
+import { FacebookIcon, InstagramIcon, NewsIcon } from './Icons';
 import { Reveal, SectionHeader } from './SectionHeader';
 
 function ChannelIcon({ type }) {
+  if (type === 'instagram') return <InstagramIcon size={22} />;
   if (type === 'facebook') return <FacebookIcon size={22} />;
-  if (type === 'youtube') return <YouTubeIcon size={22} />;
   return <NewsIcon size={22} />;
 }
 
@@ -15,8 +15,8 @@ export function SocialPresence() {
         <SectionHeader
           center
           eyebrow="Digital Presence"
-          title="Verified Profiles & Media Channels"
-          subtitle="Only independently verified profiles and authentic media links are published here. Official regional video coverage is accessible directly via verified broadcast channels."
+          title="Social Profiles & Regional Coverage"
+          subtitle="Stay connected with Sri Pulimamidi Raju’s community announcements, Sadashivpet events, and regional news updates across Instagram, Facebook, and local publications."
         />
 
         <div className="social-grid">

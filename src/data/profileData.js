@@ -1,12 +1,26 @@
 export const FACEBOOK_URL = 'https://www.facebook.com/profile.php?id=100083814886649';
-export const YOUTUBE_FEATURED_URL = 'https://www.youtube.com/watch?v=jOSoOw4CUhw';
-export const YOUTUBE_VELTUR_URL = 'https://www.youtube.com/watch?v=8wya1qaEink';
+export const INSTAGRAM_URL = 'https://www.instagram.com/';
+
+export const DEVELOPER_CREDITS = {
+  leadDeveloper: {
+    name: 'Venkat Asrith',
+    role: 'Lead Developer (MERN Stack)',
+    url: 'https://www.linkedin.com/in/venkatasrith',
+  },
+  researcher: {
+    name: 'Sunny Pendela',
+    role: 'Research & Content Verification',
+    url: 'https://www.linkedin.com/in/sunny-pendela/',
+  },
+};
 
 export const NAV_LINKS = [
-  { href: '#about', label: 'About', mobileLabel: 'About & Background' },
-  { href: '#journey', label: 'Journey', mobileLabel: 'Journey & Timeline' },
-  { href: '#engagement', label: 'Activities', mobileLabel: 'Public Activities' },
-  { href: '#region', label: 'Region', mobileLabel: 'Sadashivpet & Sangareddy' },
+  { href: '#about', label: 'About', mobileLabel: 'About & Biodata' },
+  { href: '#vision', label: 'Vision', mobileLabel: 'Vision & Priorities' },
+  { href: '#community', label: 'Leadership', mobileLabel: 'Mudiraj Sangam' },
+  { href: '#journey', label: 'Journey', mobileLabel: 'Timeline Journey' },
+  { href: '#philanthropy', label: 'Service', mobileLabel: 'Social Service' },
+  { href: '#harmony', label: 'Harmony', mobileLabel: 'Cultural & Faith' },
   { href: '#gallery', label: 'Gallery', mobileLabel: 'Photo Gallery' },
   { href: '#media', label: 'Media', mobileLabel: 'Media & News' },
   { href: '#contact', label: 'Connect', mobileLabel: 'Contact & Connect' },
@@ -15,129 +29,256 @@ export const NAV_LINKS = [
 export const HERO_FACTS = [
   { label: 'Birthplace', value: 'Pathakeri, Sadashivpet' },
   { label: 'Community Role', value: 'Mudiraj Sangam President' },
-  { label: 'Public Contest', value: '2023 Sangareddy MLA' },
+  { label: 'Core Priorities', value: 'Education & Healthcare' },
 ];
 
-export const PROFILE_META = [
+export const IMPACT_METRICS = [
+  { numeric: 40, suffix: '', prefix: '30–', label: 'Villages Served with Borewells (₹40 Lakh)' },
+  { numeric: 54, suffix: ' ft', prefix: '', label: 'Sri Hanuman Statue, NH-65 (₹3.5 Crore)' },
+  { numeric: 1, suffix: ' Cr+', prefix: '₹', label: 'Temple Preservation Across Sadashivpet' },
+  { numeric: 10, suffix: '', prefix: '', label: 'Village Mosques Supported (₹10 Lakh Each)' },
+  { numeric: 8, suffix: '', prefix: '', label: 'Vaikuntha Chariots Donated to Villages' },
+];
+
+export const BIODATA_SPECS = [
+  { key: 'Full Name', value: 'Sri Pulimamidi Raju (PMR)' },
   { key: 'Date of Birth', value: '15 December 1980' },
-  { key: 'Education', value: 'SSC (1996), Govt. High School, Sadashivpet' },
-  { key: 'Leadership', value: 'PMR Foundation & Mudiraj Sangam' },
-  { key: 'Home & Civic Base', value: 'Sadashivpet, Sangareddy District' },
+  { key: 'Parents', value: 'Late Sri Pulimamidi Mallaiah & Smt. Pulimamidi Bhagamma' },
+  { key: 'Education', value: 'SSC (1995–1996), Zilla Parishad Boys’ High School, Sadashivpet' },
+  { key: 'Profession', value: 'Entrepreneur — PMR Developer Infrastructure' },
+  { key: 'Present Designation', value: 'Sangareddy District President, Mudiraj Sangam' },
+  { key: 'Municipal Service', value: '12th Ward Councillor, Sadashivpet (Elected 2020)' },
+  { key: 'Permanent Address', value: 'H.No. 4-1-1/8/26/6, Guru Nagar Colony, Sadashivpet – 502291' },
 ];
 
-// Chronologically sorted (earliest milestone to present)
+export const VISION_PILLARS = [
+  {
+    number: '01',
+    badge: 'Primary Priority · Education',
+    title: 'Accessible Quality Education & Youth Readiness',
+    summary:
+      'Committed to strengthening government and local school infrastructure in Sadashivpet and Sangareddy so students from rural and Backward Class households receive strong foundational learning, scholarships, and career pathways.',
+    points: [
+      'Upgrading learning environments across Zilla Parishad and municipal schools in Sadashivpet Mandal',
+      'Encouraging holistic youth development through martial arts awards, chess competitions, and village cricket tournaments',
+      'Expanding educational advocacy and scheme awareness for students within Mudiraj and underserved communities',
+    ],
+  },
+  {
+    number: '02',
+    badge: 'Primary Priority · Health Sector',
+    title: 'Preventive Healthcare, Clean Water & Maternal Support',
+    summary:
+      'Placing community health and safe drinking water at the centre of regional development—bridging immediate hospital and rural care gaps with practical, compassionate intervention.',
+    points: [
+      'Clean drinking water plants at government hospitals and sustained borehole access across 30–40 district villages',
+      'Free healthcare assistance for expectant mothers, blood donation camps, and emergency ambulance support',
+      'Mobility empowerment for persons with disabilities and nutritional outreach for vulnerable families and girls',
+    ],
+  },
+  {
+    number: '03',
+    badge: 'Regional Development · Infrastructure',
+    title: 'Dignified Civic Amenities & Urban Planning',
+    summary:
+      'Applying real-world experience from PMR Developer Infrastructure to foster balanced housing, better local transit amenities, and inclusive public spaces across the Sangareddy corridor.',
+    points: [
+      'Commuter-friendly amenities including Sadashivpet bus-stop seating and accessible village thoroughfares',
+      'Community wedding halls in rural hubs like Kambala village to support orphaned and low-income families',
+      'Balanced urban-rural planning supporting small businesses, farmers, and families across Sadashivpet',
+    ],
+  },
+];
+
+export const COMMUNITY_LEADERSHIP_PILLARS = [
+  {
+    category: 'Foundation of Leadership',
+    title: 'Community Trust',
+    description:
+      'Built an enduring foundation of credibility within the Mudiraj community through years of accessible grassroots service and steadfast advocacy.',
+  },
+  {
+    category: 'Foundation of Leadership',
+    title: 'Active Involvement',
+    description:
+      'Consistent participation in local welfare drives, youth and educational initiatives, and family-level community support across Sangareddy.',
+  },
+  {
+    category: 'District Mandate',
+    title: 'Official Representation',
+    description:
+      'Serving as spokesperson for the Mudiraj community in Sangareddy—representing social, economic, and developmental needs before authorities.',
+  },
+  {
+    category: 'District Mandate',
+    title: 'Socio-Economic Advocacy',
+    description:
+      'Advocating for educational advancement, government scheme access, fisherfolk welfare, and stronger livelihood opportunities.',
+  },
+  {
+    category: 'Regional Impact',
+    title: 'Five-Constituency Unity',
+    description:
+      'Appointed President of the Five-Constituency Mudiraj Sangham in 2021, fostering solidarity and mutual collaboration across the district.',
+  },
+  {
+    category: 'Regional Impact',
+    title: 'Grassroots Execution',
+    description:
+      'Overseeing district conventions, cultural tributes like Panduga Sayanna Jayanthi, and welfare programmes that empower communities.',
+  },
+];
+
+// Chronologically sorted for the Horizontal ScrollTrigger Timeline
 export const TIMELINE_MILESTONES = [
   {
+    step: '01',
     year: '1995 – 1996',
     title: 'Early Education in Sadashivpet',
+    subtitle: 'Pathakeri Village & ZP Boys’ High School',
     description:
-      'Completed Secondary School Certificate (SSC) at Government / Zilla Parishad Boys’ High School, Sadashivpet, after growing up in Pathakeri village, Sadashivpet Mandal.',
-    source: 'Documented in educational & public biographical records',
+      'Born on December 15, 1980, in Pathakeri village to Sri Pulimamidi Mallaiah and Smt. Pulimamidi Bhagamma, Raju completed his Secondary Board Education (SSC) at Zilla Parishad Boys’ High School, Sadashivpet.',
+    tag: 'Foundational Years',
   },
   {
+    step: '02',
+    year: '2000s – 2013',
+    title: 'PMR Developer Infrastructure',
+    subtitle: 'Entrepreneurship & Regional Development',
+    description:
+      'Founded PMR Developer Infrastructure to build essential housing, transportation corridors, and urban-planning initiatives around Sadashivpet and Sangareddy while expanding local philanthropy.',
+    tag: 'Enterprise & Growth',
+  },
+  {
+    step: '03',
     year: '2013',
-    title: 'Entry into Active Politics & Infrastructure Enterprise',
+    title: 'Entry into Active Politics',
+    subtitle: 'Joining the BRS Party',
     description:
-      'Entered active public life with the Bharat Rashtra Samithi (BRS) while developing PMR Developer Infrastructure and local philanthropic initiatives across Sadashivpet.',
-    source: 'Documented in biographical & corporate registries',
+      'Entered active public politics in 2013 with the Bharat Rashtra Samithi (BRS), bringing years of grassroots social involvement into organized regional leadership.',
+    tag: 'Political Debut',
   },
   {
+    step: '04',
     year: '2020',
-    title: 'Elected 12th Ward Councillor, Sadashivpet',
+    title: '12th Ward Councillor, Sadashivpet',
+    subtitle: 'Municipal Governance Milestone',
     description:
-      'Elected as Municipal Councillor for the 12th Ward in Sadashivpet, spearheading local sanitation drives (Swachh Bharat), pension card distribution, and neighbourhood outreach.',
-    source: 'Documented in municipal & biographical records',
+      'Elected 12th Ward Councillor in Sadashivpet Municipality, leading neighbourhood sanitation drives, pension card distribution, and citizen-first municipal outreach.',
+    tag: 'Elected Office',
   },
   {
+    step: '05',
     year: '2021',
-    title: 'Sangareddy District President, Mudiraj Sangam',
+    title: 'Mudiraj Sangam District President',
+    subtitle: 'Sangareddy & Five-Constituency Mandate',
     description:
-      'Elected District President for the Mudiraj Sangam in Sangareddy and appointed President of the Five-Constituency Mudiraj Sangham, advocating for community welfare and social unity.',
-    source: 'Documented in regional press & Mudiraj Mahasabha records',
+      'Elected Sangareddy District President of the Mudiraj Sangam and appointed President of the Five-Constituency Mudiraj Sangham, championing community unity and welfare.',
+    tag: 'Community Mandate',
   },
   {
-    year: 'September – November 2023',
-    title: 'Sangareddy Assembly Election Candidacy',
+    step: '06',
+    year: 'Sep – Nov 2023',
+    title: 'Sangareddy Assembly Candidacy',
+    subtitle: 'Contested 2023 Telangana Polls',
     description:
-      'Joined the Bharatiya Janata Party (BJP) at Ambedkar Stadium, Sangareddy in September 2023 and contested the 2023 Telangana Assembly election from Sangareddy constituency, securing 20,921 votes (11.16%).',
-    source: 'Verified via Election Commission of India & Deccan Chronicle',
+      'Joined the BJP in September 2023 at Ambedkar Stadium, Sangareddy, and contested the Sangareddy Assembly seat in November 2023, securing 20,921 votes (11.16%).',
+    tag: 'Assembly Contest',
   },
   {
-    year: 'April 2024',
-    title: 'Transition to Indian National Congress (INC)',
+    step: '07',
+    year: 'Apr 2024 – 2026',
+    title: 'INC Transition & PMR Foundation',
+    subtitle: 'Ongoing Civic & Cultural Service',
     description:
-      'Formally joined the Indian National Congress on April 13, 2024, in Hyderabad in the presence of Telangana Chief Minister A. Revanth Reddy, Minister Konda Surekha, and senior leader T. Jagga Reddy.',
-    source: 'Verified via The New Indian Express & Telangana Today',
-  },
-  {
-    year: '2024 – 2026',
-    title: 'PMR Foundation & Continuing Regional Engagement',
-    description:
-      'Active across Sadashivpet and Sangareddy through the PMR Foundation—hosting Navaratri Annadanam, Panduga Sayanna Jayanthi programmes, Diwali Lakshmi Puja at the Sadashivpet camp office, and civic felicitations.',
-    source: 'Documented in NewsPage & Aadab Hyderabad (Oct–Dec 2026)',
+      'Joined the Indian National Congress in April 2024 in the presence of CM A. Revanth Reddy and continues active public service across Sadashivpet through the PMR Foundation.',
+    tag: 'Continuing Service',
   },
 ];
 
-export const PUBLIC_ACTIVITIES = [
+export const PHILANTHROPY_INITIATIVES = [
   {
-    tag: 'Community Dialogue',
-    title: 'Grassroots Listening & Harmony',
+    tag: 'Clean Water · ₹40 Lakh + ₹1.5 Lakh',
+    title: 'Government Hospital Water Plant & 30–40 Village Borewells',
     description:
-      'Regularly engaging with elders, faith leaders, and families across Sadashivpet Mandal—supporting temple restorations alongside mosque and church infrastructure contributions to strengthen communal harmony.',
-    image: '/assets/images/community-interaction-01.webp',
-    alt: 'Sri Pulimamidi Raju seated with community elders and religious leaders in warm dialogue',
-    width: 1400,
-    height: 664,
-  },
-  {
-    tag: 'Public Meetings',
-    title: 'Mudiraj Sangam & BC Mobilization',
-    description:
-      'As Sangareddy District President of the Mudiraj Sangam, convening district-level conferences, representation petitions, and fisherfolk welfare meetings across Sangareddy’s five constituencies.',
-    image: '/assets/images/public-meeting-01.webp',
-    alt: 'Large public gathering of women and community members at Mudiraj Mahasabha convention',
-    width: 1400,
-    height: 561,
-  },
-  {
-    tag: 'Devotional & Cultural',
-    title: 'Spiritual Traditions & Annadanam',
-    description:
-      'Performing annual Diwali Lakshmi Puja at the Sadashivpet camp office, hosting Devi Navaratri Annadanam at Chapalakeri Mahankali Temple, and sponsoring the 54-foot Hanuman statue landmark at Maddikunta X Road.',
-    image: '/assets/images/devotional-diwali-puja.webp',
-    alt: 'Diwali Lakshmi Puja performed by Sri Pulimamidi Raju at his Sadashivpet camp office',
-    width: 700,
-    height: 420,
-  },
-  {
-    tag: 'Youth & Welfare',
-    title: 'Youth Sports, Health & Mobility Support',
-    description:
-      'Encouraging local youth through martial arts awards, chess and cricket tournaments, blood donation drives, auto-rickshaw support for persons with disabilities, and free assistance for expectant mothers.',
-    image: '/assets/images/community-event-01.webp',
-    alt: 'Sri Pulimamidi Raju presenting an award to a young martial arts student',
-    width: 1200,
-    height: 864,
-  },
-  {
-    tag: 'Village Outreach',
-    title: 'Drinking Water & Rural Amenities',
-    description:
-      'Funding a drinking water plant at Sangareddy Government Hospital, borewells across 30–40 district villages, 8 Vaikuntha chariots, Sadashivpet bus-stop seating, and a community wedding hall in Kambala village.',
+      'Established a ₹1,50,000 drinking water plant at Sangareddy Government Hospital for patients and staff, and funded ₹40 lakh in boreholes across 30 to 40 villages in Sangareddy district.',
     image: '/assets/images/community-reception-01.webp',
-    alt: 'Community members welcoming Sri Pulimamidi Raju with saffron shawl at Mudiraj Bhavan',
+    alt: 'Community reception for Sri Pulimamidi Raju in Sangareddy district',
     width: 1400,
     height: 691,
   },
   {
-    tag: 'Civic Relief',
-    title: 'Food Security & Pandemic Relief',
+    tag: 'Food Security & Pandemic Aid',
+    title: 'Permanent Annadanam Facility & COVID-19 Relief',
     description:
-      'Establishing a permanent food donation facility in Sadashivpet for the elderly, orphaned, and differently abled, alongside month-long essential ration kits distributed during the COVID-19 crisis.',
+      'Established a permanent food donation centre in Sadashivpet serving the elderly, orphaned, and persons with disabilities—and distributed month-long essential ration kits during COVID-19.',
     image: '/assets/images/community-felicitation-01.webp',
-    alt: 'Community leaders felicitating Sri Pulimamidi Raju at a youth and social event',
+    alt: 'Community members honouring Sri Pulimamidi Raju for social service',
     width: 1200,
     height: 513,
+  },
+  {
+    tag: 'Social Support · ₹12 Lakh',
+    title: 'Kambala Village Function Hall for Needy Weddings',
+    description:
+      'Constructed a ₹12 lakh function hall in Kambala village (Sadashivpet Mandal) dedicated to hosting dignified weddings for orphans, underprivileged families, and elderly citizens.',
+    image: '/assets/images/community-interaction-01.webp',
+    alt: 'Sri Pulimamidi Raju in heartfelt conversation with elders and villagers',
+    width: 1400,
+    height: 664,
+  },
+  {
+    tag: 'Healthcare & Mobility',
+    title: 'Autos for Disabled Citizens, Maternal Care & Ambulances',
+    description:
+      'Provided auto-rickshaws to persons with disabilities for independent livelihoods, free healthcare support for expectant mothers, nutritional aid for girls, and ambulance conveyance in Sadashivpet.',
+    image: '/assets/images/community-event-01.webp',
+    alt: 'Sri Pulimamidi Raju encouraging young students and community members',
+    width: 1200,
+    height: 864,
+  },
+  {
+    tag: 'Civic & Memorial Heritage',
+    title: '8 Vaikuntha Chariots, ₹24L Land Gift & ₹75L Welcome Arches',
+    description:
+      'Bestowed Vaikuntha chariots to 8 Sangareddy villages, donated ₹24 lakh worth of land to the Brahmin community in Sadashivpet, arranged bus-stop seating, and supported ₹75 lakh memorial arches for Late Pulimamidi Mallaiah.',
+    image: '/assets/images/public-meeting-01.webp',
+    alt: 'Large gathering of community members and women in Sangareddy',
+    width: 1400,
+    height: 561,
+  },
+];
+
+export const HARMONY_INITIATIVES = [
+  {
+    tag: 'Spiritual Landmark · ₹3.5 Crore',
+    title: '54-Foot Sri Hanuman Statue at Maddikunta X Road',
+    description:
+      'Personally funding a 54-foot Sri Hanuman statue at Maddikunta X Road along NH-65 in Sadashivpet, creating an enduring spiritual and cultural landmark accessible to all devotees and travellers.',
+    image: '/assets/images/hanuman-statue-project.webp',
+    alt: '54-foot Hanuman statue under construction at Maddikunta X Road, NH-65',
+    width: 1400,
+    height: 921,
+  },
+  {
+    tag: 'Temple Heritage · ₹1 Crore',
+    title: 'Sadashivpet Hindu Temple Preservation & Diwali Puja',
+    description:
+      'Dedicated ₹1 crore toward the upkeep and enhancement of Hindu temples in Sadashivpet Mandal, alongside annual Diwali Lakshmi Puja, Navaratri Annadanam, and donating a Chhatrapati Shivaji Maharaj statue.',
+    image: '/assets/images/devotional-diwali-puja.webp',
+    alt: 'Diwali Lakshmi Puja at Sri Pulimamidi Raju camp office in Sadashivpet',
+    width: 700,
+    height: 420,
+  },
+  {
+    tag: 'Interfaith Harmony · 10 Mosques & Churches',
+    title: 'Inclusive Support Across Mosques & Churches',
+    description:
+      'Supported the construction of 10 mosques across 10 villages in Sadashivpet Mandal (₹10 lakh each) and contributed ₹10 lakh toward church infrastructure—building bridges of unity and mutual respect across faiths.',
+    image: '/assets/images/public-meeting-02.webp',
+    alt: 'Inclusive community leadership gathering in Sangareddy district',
+    width: 1400,
+    height: 721,
   },
 ];
 
@@ -155,8 +296,8 @@ export const REGION_PLACES = [
     subtitle: '54-foot Sri Hanuman statue project site',
   },
   {
-    title: 'Kambala & 30+ Villages',
-    subtitle: 'Function hall for needy weddings & borewells',
+    title: 'Kambala & 30–40 Villages',
+    subtitle: 'Wedding function hall, borewells & Vaikuntha chariots',
   },
 ];
 
@@ -372,28 +513,29 @@ export const MEDIA_ARTICLES = [
   },
 ];
 
+// Instagram + Facebook + Regional News (YouTube removed as requested)
 export const SOCIAL_CHANNELS = [
+  {
+    type: 'instagram',
+    title: 'Instagram',
+    description:
+      'Follow Sri Pulimamidi Raju’s daily public engagement, Sadashivpet event photography, and community highlights.',
+    url: INSTAGRAM_URL,
+    cta: 'Connect on Instagram',
+  },
   {
     type: 'facebook',
     title: 'Facebook',
     description:
-      'Public profile linked for community announcements, festival greetings, and Sangareddy public updates.',
+      'Public profile for community announcements, festival greetings, and Sangareddy district updates.',
     url: FACEBOOK_URL,
     cta: 'Open Facebook Profile',
   },
   {
-    type: 'youtube',
-    title: 'YouTube Media Coverage',
-    description:
-      'Recorded public meetings, Veltur fisherfolk felicitation, and Sangareddy interviews covered by regional Telugu channels including V6 News, Swecha TV, and Prajavedika News.',
-    url: YOUTUBE_VELTUR_URL,
-    cta: 'Watch Veltur Felicitation',
-  },
-  {
     type: 'news',
-    title: 'Regional News & Public Updates',
+    title: 'Regional News & Updates',
     description:
-      'Ongoing coverage of Sadashivpet civic events, Navaratri Annadanam, festival greetings, and community programmes documented across local Telangana publications.',
+      'Ongoing coverage of Sadashivpet civic events, Navaratri Annadanam, festival greetings, and community programmes documented in Telangana press.',
     url: 'https://www.newspage.co.in/2026/12/sangareddy-leader-pulimamidi-raju-today-news-updates.html',
     cta: 'View Recent Coverage',
   },

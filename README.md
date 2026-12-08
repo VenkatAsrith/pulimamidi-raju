@@ -1,73 +1,54 @@
-# Sri Pulimamidi Raju (PMR) — Personal Leadership Portfolio (React + Vite)
+# Sri Pulimamidi Raju (PMR) — Personal Leadership Portfolio
 
-A modern, responsive React application presenting the public profile, community service, chronological journey, regional connection to Sadashivpet and Sangareddy, authentic photo archive, and verified media coverage of **Sri Pulimamidi Raju**.
+A modern, responsive **React + Vite** leadership portfolio presenting the early life, Vision for Education & Healthcare, Mudiraj Sangam community leadership, GSAP ScrollTrigger horizontal journey timeline, humanitarian philanthropy, cultural & interfaith harmony, regional connection to Sadashivpet and Sangareddy, authentic photo gallery, and verified press coverage of **Sri Pulimamidi Raju**.
 
-## Project Structure
+## Key Features & Architecture
 
-```text
-pulimamidi-raju/
-├── index.html                        # Vite HTML entry point (SEO, Open Graph, Google Fonts)
-├── package.json                      # React 18 + Vite 6 dependencies & scripts
-├── vite.config.js                    # Vite React configuration
-├── README.md                         # Documentation & setup instructions
-├── public/
-│   ├── 404.html                      # Custom static 404 fallback page
-│   ├── robots.txt                    # Search engine crawler instructions
-│   ├── sitemap.xml                   # XML sitemap (update canonical domain before deploy)
-│   └── assets/
-│       ├── icons/
-│       │   ├── favicon.svg           # Saffron & gold PR monogram favicon
-│       │   └── lotus-divider.svg     # Subtle editorial section divider
-│       └── images/                   # 25 optimized WebP photographs
-└── src/
-    ├── main.jsx                      # React root mount
-    ├── App.jsx                       # Section composition & active nav observer
-    ├── styles/
-    │   └── global.css                # Saffron-ivory design tokens, layouts & responsiveness
-    ├── data/
-    │   └── profileData.js            # Chronologically & reverse-chronologically sorted data
-    ├── hooks/
-    │   └── useRevealOnScroll.js      # Reusable IntersectionObserver scroll reveal hook
-    └── components/
-        ├── Icons.jsx                 # Reusable SVG icons
-        ├── SectionHeader.jsx         # Shared Reveal wrapper & editorial section header
-        ├── Navbar.jsx                # Sticky transparent-to-ivory navbar & mobile drawer
-        ├── Hero.jsx                  # Hero portrait & introduction
-        ├── About.jsx                 # Personal profile & biographical overview
-        ├── Journey.jsx               # Chronological timeline (1995–2026)
-        ├── PublicEngagement.jsx      # Community service & PMR Foundation activities
-        ├── RegionalIdentity.jsx      # Sadashivpet & Sangareddy corridor schematic & photos
-        ├── PhotoGallery.jsx          # Filterable masonry-style photo archive
-        ├── Lightbox.jsx              # Keyboard-accessible photograph lightbox
-        ├── MediaNews.jsx             # Verified English & Telugu press coverage (newest first)
-        ├── SocialPresence.jsx        # Verified Facebook, YouTube & news channels
-        ├── ContactSection.jsx        # Sadashivpet camp office details & enquiry composer
-        └── Footer.jsx                # Minimal editorial footer
-```
+1. **Preserved Saffron & Ivory Visual Identity**
+   - Uses Warm Ivory (`#FFF9EF`), Pure White (`#FFFFFF`), Soft Gold (`#C9A45C`), Light Beige (`#F4EBDD`), Charcoal (`#252525`), and restrained Deep Saffron (`#D97706` / `#F59E0B`).
+   - Portrait-based circular tab favicon (`public/assets/icons/favicon.png` & `apple-touch-icon.png`) and circular portrait avatar in the navigation bar.
+
+2. **GSAP Loading & Scroll-Triggered Animations**
+   - **Preloader Curtain (`Preloader.jsx`)**: Warm-ivory intro curtain with word-by-word reveal and progress sweep, respecting `prefers-reduced-motion`.
+   - **Scroll-Triggered Text & Metric Animations (`AnimatedText.jsx`, `ImpactMetrics.jsx`)**: Word-level headline reveals and animated regional impact counters (`30–40` villages, `54 ft` Maddikunta Hanuman landmark, `₹1 Cr+` temple preservation, `10` village mosques, `8` Vaikuntha chariots).
+   - **GSAP ScrollTrigger Horizontal Timeline (`Journey.jsx`)**: Replaces generic vertical card stacks with a pinned horizontal scrub timeline on desktop (`>= 900px`), interactive year-scrubber pills, Prev/Next buttons, and a touch-friendly horizontal scroll-snap track on mobile.
+   - **Reading Progress & Back-to-Top (`ScrollProgress.jsx`)**: Hairline saffron-gold scroll progress bar and smooth return-to-top button.
+
+3. **Dedicated Separate Sections**
+   - **Hero (`Hero.jsx`)** — Portrait, Sadashivpet/Sangareddy identity, quick facts, and CTAs.
+   - **About & Biodata (`About.jsx`)** — Pathakeri roots (Dec 15, 1980), Zilla Parishad Boys' High School (1995–96), PMR Developer Infrastructure, and structured biodata specs.
+   - **Vision & Priorities (`VisionPriorities.jsx`)** — Dedicated focus on **Education** and the **Health Sector**, alongside regional civic infrastructure.
+   - **Mudiraj Sangam Leadership (`CommunityLeadership.jsx`)** — 2021 Sangareddy District President & Five-Constituency Mudiraj Sangham mandate, trust, advocacy, and unity pillars.
+   - **Horizontal Journey (`Journey.jsx`)** — Scroll-triggered chronological milestones (1995–2026).
+   - **Philanthropy & Social Service (`Philanthropy.jsx`)** — Government Hospital water plant, 30–40 village borewells, permanent Annadanam facility, Kambala wedding hall, disability autos, maternal care, Vaikuntha chariots, memorial arches, and COVID-19 relief.
+   - **Cultural & Interfaith Harmony (`CulturalHarmony.jsx`)** — 54-ft Maddikunta Hanuman landmark, ₹1 Cr Hindu temple preservation, Chhatrapati Shivaji Maharaj statue donation, 10 village mosques, and church support.
+   - **Regional Identity (`RegionalIdentity.jsx`)** — Custom NH-65 corridor schematic for Pathakeri, Sadashivpet, Maddikunta, Kambala, and Sangareddy.
+   - **Filterable Photo Gallery & Keyboard Lightbox (`PhotoGallery.jsx`, `Lightbox.jsx`)** — Authentic WebP photographs.
+   - **Verified Media Coverage (`MediaNews.jsx`)** — Reverse-chronological press reports (NewsPage, Aadab Hyderabad, Telangana Today).
+   - **Social Presence & Contact (`SocialPresence.jsx`, `ContactSection.jsx`)** — Instagram and Facebook integration (YouTube removed per request), plus Guru Nagar Colony Sadashivpet office details and community note composer.
+   - **404 Route & Fallback (`NotFound.jsx`, `public/404.html`)** — In-app 404 handler and static fallback page.
+
+4. **Removal of Generic AI-Slop Patterns & Tags**
+   - Removed all placeholder/generic boilerplate tags, unverified ECI/legal dossier badges (`Zero Criminal Cases`, `MyNeta`, `The Leaders Page` footer links), and repetitive vertical timeline card stacks.
+   - Replaced stock imagery with 25 locally optimized, verified `.webp` photographs of Sri Pulimamidi Raju and regional events.
+   - Every factual claim, date, and external press URL is traced to verified regional sources.
 
 ## Setup & Deployment
 
-### Development
 ```bash
 npm install
-npm run dev
+npm run dev       # Local development server
+npm run build     # Production bundle into dist/
+npm run preview   # Preview production build
 ```
 
-### Production Build
-```bash
-npm run build
-npm run preview
-```
-Deploy the generated `dist/` folder directly to any static host (Netlify, Vercel, Cloudflare Pages, GitHub Pages, or Nginx/Apache). Before publishing, replace the placeholder canonical URL `https://pulimamidiraju.in/` in `index.html`, `public/robots.txt`, and `public/sitemap.xml` with your live domain.
+Deploy `dist/` to Netlify, Vercel, Cloudflare Pages, or Nginx/Apache. Update the placeholder canonical URL `https://pulimamidiraju.in/` in `index.html`, `public/robots.txt`, and `public/sitemap.xml` before publishing. If Sri Pulimamidi Raju’s exact Instagram `@username` is supplied, update `INSTAGRAM_URL` in `src/data/profileData.js`.
 
-## Verified Social & Media Sources
+### GitHub Actions CI & Pages Deployment
+- `.github/workflows/ci.yml` — Runs `npm ci`, `npm run build`, and verifies critical `dist/` artifacts on pushes and pull requests to `main`.
+- `.github/workflows/deploy-pages.yml` — Builds and deploys the production `dist/` bundle to GitHub Pages on pushes to `main` or manual dispatch.
 
-- **Facebook Profile:** https://www.facebook.com/profile.php?id=100083814886649
-- **YouTube Regional Coverage:** https://www.youtube.com/watch?v=jOSoOw4CUhw, https://www.youtube.com/watch?v=8wya1qaEink
-- **Telangana Today (Apr 13, 2024):** https://telanganatoday.com/bjp-leader-joins-congress-in-sangareddy
-- **The New Indian Express (Apr 14, 2024):** https://www.newindianexpress.com/states/telangana/2024/Apr/14/telangana-bjp-leader-joins-congress
-- **Deccan Chronicle (Sep 12, 2023):** https://www.deccanchronicle.com/nation/politics/120923/union-mos-says-mudiraj-voters-will-help-bjp-win.html
-- **NewsPage (Oct–Dec 2026):** https://www.newspage.co.in/2026/12/sangareddy-leader-pulimamidi-raju-today-news-updates.html
-- **Aadab Hyderabad (Nov 8, 2026):** https://aadabhyderabad.in/pulimamidi-raju-diwali-lakshmi-puja-sadashivapet/
+## Credits
 
-> **Note on Instagram & X (Twitter):** No public Instagram or X handle could be independently verified from public web search indexes without login access, so unverified handles were omitted rather than guessed.
+- **Lead Developer (MERN Stack Architecture & Engineering):** [Venkat Asrith](https://www.linkedin.com/in/venkatasrith)
+- **Research & Content Verification:** [Sunny Pendela](https://www.linkedin.com/in/sunny-pendela/)

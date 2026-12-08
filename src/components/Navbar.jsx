@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { FACEBOOK_URL, NAV_LINKS, YOUTUBE_FEATURED_URL } from '../data/profileData';
-import { CloseIcon, FacebookIcon, MenuIcon, YouTubeIcon } from './Icons';
+import { FACEBOOK_URL, INSTAGRAM_URL, NAV_LINKS } from '../data/profileData';
+import { CloseIcon, FacebookIcon, InstagramIcon, MenuIcon } from './Icons';
 
 export function Navbar({ activeSection }) {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -47,7 +47,15 @@ export function Navbar({ activeSection }) {
       <header className={`navbar ${isScrolled ? 'is-scrolled' : ''}`.trim()} id="navbar">
         <div className="container navbar__inner">
           <a className="brand" href="#hero" aria-label="Pulimamidi Raju Home">
-            <span className="brand__mark" aria-hidden="true">PR</span>
+            <span className="brand__avatar-wrap">
+              <img
+                className="brand__avatar"
+                src="/assets/images/raju-portrait.webp"
+                alt="Sri Pulimamidi Raju"
+                width="42"
+                height="42"
+              />
+            </span>
             <span className="brand__text">
               <span className="brand__name">Pulimamidi Raju</span>
               <span className="brand__loc">Sadashivpet · Sangareddy</span>
@@ -73,21 +81,21 @@ export function Navbar({ activeSection }) {
             <div className="nav-social">
               <a
                 className="icon-btn"
+                href={INSTAGRAM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Pulimamidi Raju on Instagram"
+              >
+                <InstagramIcon size={16} />
+              </a>
+              <a
+                className="icon-btn"
                 href={FACEBOOK_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Pulimamidi Raju on Facebook"
               >
                 <FacebookIcon size={16} />
-              </a>
-              <a
-                className="icon-btn"
-                href={YOUTUBE_FEATURED_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Pulimamidi Raju Media Coverage on YouTube"
-              >
-                <YouTubeIcon size={16} />
               </a>
             </div>
             <button
@@ -117,7 +125,18 @@ export function Navbar({ activeSection }) {
         <div className="mobile-drawer__panel" role="dialog" aria-label="Mobile Navigation">
           <div>
             <div className="mobile-drawer__top">
-              <span className="brand__name">Pulimamidi Raju</span>
+              <div className="brand">
+                <span className="brand__avatar-wrap">
+                  <img
+                    className="brand__avatar"
+                    src="/assets/images/raju-portrait.webp"
+                    alt="Sri Pulimamidi Raju"
+                    width="36"
+                    height="36"
+                  />
+                </span>
+                <span className="brand__name">Pulimamidi Raju</span>
+              </div>
               <button
                 ref={closeBtnRef}
                 type="button"
@@ -141,15 +160,26 @@ export function Navbar({ activeSection }) {
           </div>
           <div className="mobile-drawer__foot">
             <p className="mobile-drawer__loc">Sadashivpet, Sangareddy District, Telangana</p>
-            <a
-              className="btn btn--primary"
-              style={{ width: '100%' }}
-              href={FACEBOOK_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Verified Facebook Profile
-            </a>
+            <div style={{ display: 'grid', gap: '0.6rem' }}>
+              <a
+                className="btn btn--primary"
+                style={{ width: '100%' }}
+                href={FACEBOOK_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Facebook Profile
+              </a>
+              <a
+                className="btn btn--secondary"
+                style={{ width: '100%' }}
+                href={INSTAGRAM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Instagram
+              </a>
+            </div>
           </div>
         </div>
       </div>
