@@ -23,9 +23,9 @@ export function CulturalHarmony() {
                   height={item.height}
                   loading="lazy"
                 />
-                <span className="engage-card__tag">{item.tag}</span>
               </div>
               <div className="engage-card__body">
+                <span className="engage-card__eyebrow">{item.subtitle}</span>
                 <h3 className="engage-card__title">{item.title}</h3>
                 <p className="engage-card__text">{item.description}</p>
               </div>

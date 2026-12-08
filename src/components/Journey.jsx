@@ -77,14 +77,14 @@ export function Journey() {
   };
 
   return (
-    <section className="section section--beige h-timeline-section" id="journey" ref={sectionRef}>
+    <section className="section section--ivory h-timeline-section page-section" id="journey" ref={sectionRef}>
       <div className="h-timeline__pin" ref={pinWrapRef}>
         <div className="container">
           <div className="h-timeline__head">
             <SectionHeader
-              eyebrow="Scroll-Triggered Chronology"
+              eyebrow="Chronological Journey"
               title="Journey Through the Years"
-              subtitle="Scroll down to glide horizontally across Sri Pulimamidi Raju’s documented milestones—or select any year below to jump directly."
+              subtitle="Scroll down to glide horizontally across Sri Pulimamidi Raju’s documented milestones—or select any period below."
             />
 
             <div className="h-timeline__controls" aria-label="Timeline milestone navigation">
@@ -142,10 +142,6 @@ export function Journey() {
                 key={item.year}
                 className={`h-card ${activeIndex === idx ? 'is-focused' : ''}`.trim()}
               >
-                <div className="h-card__meta">
-                  <span className="h-card__step">{item.step}</span>
-                  <span className="h-card__tag">{item.tag}</span>
-                </div>
                 <div className="h-card__year">{item.year}</div>
                 <h3 className="h-card__title">{item.title}</h3>
                 <p className="h-card__sub">{item.subtitle}</p>

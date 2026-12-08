@@ -3,7 +3,7 @@ import gsap from 'gsap';
 import { HERO_FACTS } from '../data/profileData';
 import { LocationPinIcon } from './Icons';
 
-export function Hero() {
+export function Hero({ onNavigate }) {
   const heroRef = useRef(null);
 
   useEffect(() => {
@@ -21,7 +21,7 @@ export function Hero() {
           opacity: 1,
           duration: 0.72,
           stagger: 0.09,
-          delay: 0.15,
+          delay: 0.12,
           ease: 'power3.out',
         }
       );
@@ -51,8 +51,26 @@ export function Hero() {
           </p>
 
           <div className="hero__cta hero-anim">
-            <a className="btn btn--primary" href="#vision">Explore Vision &amp; Priorities</a>
-            <a className="btn btn--secondary" href="#philanthropy">View Social Activities</a>
+            <a
+              className="btn btn--primary"
+              href="/vision"
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate('/vision');
+              }}
+            >
+              Explore Vision &amp; Priorities
+            </a>
+            <a
+              className="btn btn--secondary"
+              href="/contact"
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate('/contact');
+              }}
+            >
+              Connect with PMR
+            </a>
           </div>
 
           <div className="hero__facts hero-anim">

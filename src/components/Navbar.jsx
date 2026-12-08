@@ -1,19 +1,21 @@
 import { useEffect, useRef, useState } from 'react';
-import { FACEBOOK_URL, INSTAGRAM_URL, NAV_LINKS } from '../data/profileData';
+import { FACEBOOK_URL, INSTAGRAM_URL, NAV_PAGES } from '../data/profileData';
 import { CloseIcon, FacebookIcon, InstagramIcon, MenuIcon } from './Icons';
 
-export function Navbar({ activeSection }) {
+export function Navbar({ currentPath, onNavigate }) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [drawerOpen, setDrawerOpen] = useState(false);
   const closeBtnRef = useRef(null);
   const openBtnRef = useRef(null);
 
+  const isHome = currentPath === '/';
+
   useEffect(() => {
-    const onScroll = () => setIsScrolled(window.scrollY > 28);
+    const onScroll = () => setIsScrolled(window.scrollY > 28 || !isHome);
     window.addEventListener('scroll', onScroll, { passive: true });
     onScroll();
     return () => window.removeEventListener('scroll', onScroll);
-  }, []);
+  }, [isHome]);
 
   useEffect(() => {
     document.body.style.overflow = drawerOpen ? 'hidden' : '';
@@ -42,11 +44,22 @@ export function Navbar({ activeSection }) {
     openBtnRef.current?.focus();
   };
 
+  const handleLinkClick = (e, path) => {
+    e.preventDefault();
+    setDrawerOpen(false);
+    onNavigate(path);
+  };
+
   return (
     <>
       <header className={`navbar ${isScrolled ? 'is-scrolled' : ''}`.trim()} id="navbar">
         <div className="container navbar__inner">
-          <a className="brand" href="#hero" aria-label="Pulimamidi Raju Home">
+          <a
+            className="brand"
+            href="/"
+            aria-label="Pulimamidi Raju Home"
+            onClick={(e) => handleLinkClick(e, '/')}
+          >
             <span className="brand__avatar-wrap">
               <img
                 className="brand__avatar"
@@ -64,11 +77,12 @@ export function Navbar({ activeSection }) {
 
           <nav aria-label="Primary navigation">
             <ul className="nav-links" id="nav-links">
-              {NAV_LINKS.map((link) => (
-                <li key={link.href}>
+              {NAV_PAGES.map((link) => (
+                <li key={link.path}>
                   <a
-                    href={link.href}
-                    className={activeSection === link.href ? 'is-active' : ''}
+                    href={link.path}
+                    className={currentPath === link.path ? 'is-active' : ''}
+                    onClick={(e) => handleLinkClick(e, link.path)}
                   >
                     {link.label}
                   </a>
@@ -149,37 +163,47 @@ export function Navbar({ activeSection }) {
               </button>
             </div>
             <ul className="mobile-nav">
-              {NAV_LINKS.map((link) => (
-                <li key={link.href}>
-                  <a href={link.href} onClick={() => setDrawerOpen(false)}>
+              {NAV_PAGES.map((link) => (
+                <li key={link.path}>
+                  <a
+                    href={link.path}
+                    className={currentPath === link.path ? 'is-active' : ''}
+                    onClick={(e) => handleLinkClick(e, link.path)}
+                  >
                     {link.mobileLabel} <span>&rarr;</span>
                   </a>
                 </li>
               ))}
+              <li>
+                <a
+                  href="/developers"
+                  className={currentPath === '/developers' ? 'is-active' : ''}
+                  onClick={(e) => handleLinkClick(e, '/developers')}
+                >
+                  Developers &amp; Research <span>&rarr;</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/copyright"
+                  className={currentPath === '/copyright' ? 'is-active' : ''}
+                  onClick={(e) => handleLinkClick(e, '/copyright')}
+                >
+                  Copyright Notice <span>&rarr;</span>
+                </a>
+              </li>
             </ul>
           </div>
           <div className="mobile-drawer__foot">
             <p className="mobile-drawer__loc">Sadashivpet, Sangareddy District, Telangana</p>
-            <div style={{ display: 'grid', gap: '0.6rem' }}>
-              <a
-                className="btn btn--primary"
-                style={{ width: '100%' }}
-                href={FACEBOOK_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Facebook Profile
-              </a>
-              <a
-                className="btn btn--secondary"
-                style={{ width: '100%' }}
-                href={INSTAGRAM_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Instagram
-              </a>
-            </div>
+            <a
+              className="btn btn--primary"
+              style={{ width: '100%' }}
+              href="/contact"
+              onClick={(e) => handleLinkClick(e, '/contact')}
+            >
+              Connect with Pulimamidi Raju
+            </a>
           </div>
         </div>
       </div>

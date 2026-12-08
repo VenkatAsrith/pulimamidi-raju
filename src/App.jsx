@@ -1,10 +1,13 @@
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { About } from './components/About';
 import { CommunityLeadership } from './components/CommunityLeadership';
 import { ContactSection } from './components/ContactSection';
+import { CopyrightPage } from './components/CopyrightPage';
 import { CulturalHarmony } from './components/CulturalHarmony';
+import { DevelopersPage } from './components/DevelopersPage';
 import { Footer } from './components/Footer';
 import { Hero } from './components/Hero';
+import { HomeHighlights } from './components/HomeHighlights';
 import { ImpactMetrics } from './components/ImpactMetrics';
 import { Journey } from './components/Journey';
 import { MediaNews } from './components/MediaNews';
@@ -17,60 +20,123 @@ import { RegionalIdentity } from './components/RegionalIdentity';
 import { ScrollProgress } from './components/ScrollProgress';
 import { SocialPresence } from './components/SocialPresence';
 import { VisionPriorities } from './components/VisionPriorities';
-import { NAV_LINKS } from './data/profileData';
 
-function isHomePath(pathname) {
-  return pathname === '/' || pathname === '/index.html';
+const PAGE_TITLES = {
+  '/': 'Sri Pulimamidi Raju (PMR) — Public Leader | Sadashivpet & Sangareddy, Telangana',
+  '/about': 'About & Leadership — Sri Pulimamidi Raju (PMR)',
+  '/vision': 'Vision: Education & Healthcare — Sri Pulimamidi Raju (PMR)',
+  '/journey': 'Chronological Journey — Sri Pulimamidi Raju (PMR)',
+  '/service': 'Social Service & Harmony — Sri Pulimamidi Raju (PMR)',
+  '/gallery': 'Photo Gallery — Sri Pulimamidi Raju (PMR)',
+  '/media': 'Media & Social Presence — Sri Pulimamidi Raju (PMR)',
+  '/contact': 'Connect with Sri Pulimamidi Raju (PMR)',
+  '/developers': 'Developers & Research Credits — Sri Pulimamidi Raju (PMR)',
+  '/copyright': 'Copyright & Attribution — Sri Pulimamidi Raju (PMR)',
+};
+
+function normalizePath(rawPath) {
+  if (!rawPath || rawPath === '/index.html') return '/';
+  const cleaned = rawPath.replace(/\/+$/, '');
+  return cleaned || '/';
 }
 
 export default function App() {
-  const [activeSection, setActiveSection] = useState('');
-  const [pathname, setPathname] = useState(() =>
-    typeof window !== 'undefined' ? window.location.pathname : '/'
+  const [currentPath, setCurrentPath] = useState(() =>
+    typeof window !== 'undefined' ? normalizePath(window.location.pathname) : '/'
   );
 
+  const navigate = useCallback((to) => {
+    const next = normalizePath(to);
+    if (next !== currentPath) {
+      window.history.pushState({}, '', next);
+      setCurrentPath(next);
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, [currentPath]);
+
   useEffect(() => {
-    const onPopState = () => setPathname(window.location.pathname);
+    const onPopState = () => setCurrentPath(normalizePath(window.location.pathname));
     window.addEventListener('popstate', onPopState);
     return () => window.removeEventListener('popstate', onPopState);
   }, []);
 
   useEffect(() => {
-    if (!isHomePath(pathname) || !('IntersectionObserver' in window)) return;
+    document.title =
+      PAGE_TITLES[currentPath] || '404 — Page Not Found | Sri Pulimamidi Raju (PMR)';
+  }, [currentPath]);
 
-    const sectionEls = NAV_LINKS.map((link) =>
-      document.querySelector(link.href)
-    ).filter(Boolean);
-
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            setActiveSection(`#${entry.target.id}`);
-          }
-        });
-      },
-      { rootMargin: '-35% 0px -55% 0px' }
-    );
-
-    sectionEls.forEach((sec) => observer.observe(sec));
-    return () => observer.disconnect();
-  }, [pathname]);
-
-  if (!isHomePath(pathname)) {
-    return (
-      <>
-        <Navbar activeSection="" />
-        <NotFound
-          onGoHome={() => {
-            window.history.pushState({}, '', '/');
-            setPathname('/');
-          }}
-        />
-        <Footer />
-      </>
-    );
-  }
+  const renderPage = () => {
+    switch (currentPath) {
+      case '/':
+        return (
+          <main id="main-content">
+            <Hero onNavigate={navigate} />
+            <ImpactMetrics />
+            <HomeHighlights onNavigate={navigate} />
+          </main>
+        );
+      case '/about':
+        return (
+          <main id="main-content" className="page-top-pad">
+            <About />
+            <CommunityLeadership />
+          </main>
+        );
+      case '/vision':
+        return (
+          <main id="main-content" className="page-top-pad">
+            <VisionPriorities />
+          </main>
+        );
+      case '/journey':
+        return (
+          <main id="main-content" className="page-top-pad">
+            <Journey />
+          </main>
+        );
+      case '/service':
+        return (
+          <main id="main-content" className="page-top-pad">
+            <Philanthropy />
+            <CulturalHarmony />
+            <RegionalIdentity />
+          </main>
+        );
+      case '/gallery':
+        return (
+          <main id="main-content" className="page-top-pad">
+            <PhotoGallery />
+          </main>
+        );
+      case '/media':
+        return (
+          <main id="main-content" className="page-top-pad">
+            <MediaNews />
+            <SocialPresence />
+          </main>
+        );
+      case '/contact':
+        return (
+          <main id="main-content" className="page-top-pad">
+            <ContactSection />
+          </main>
+        );
+      case '/developers':
+        return (
+          <main id="main-content" className="page-top-pad">
+            <DevelopersPage onNavigate={navigate} />
+          </main>
+        );
+      case '/copyright':
+        return (
+          <main id="main-content" className="page-top-pad">
+            <CopyrightPage onNavigate={navigate} />
+          </main>
+        );
+      default:
+        return <NotFound onGoHome={() => navigate('/')} />;
+    }
+  };
 
   return (
     <>
@@ -81,25 +147,11 @@ export default function App() {
         Skip to main content
       </a>
 
-      <Navbar activeSection={activeSection} />
+      <Navbar currentPath={currentPath} onNavigate={navigate} />
 
-      <main id="main-content">
-        <Hero />
-        <ImpactMetrics />
-        <About />
-        <VisionPriorities />
-        <CommunityLeadership />
-        <Journey />
-        <Philanthropy />
-        <CulturalHarmony />
-        <RegionalIdentity />
-        <PhotoGallery />
-        <MediaNews />
-        <SocialPresence />
-        <ContactSection />
-      </main>
+      {renderPage()}
 
-      <Footer />
+      <Footer onNavigate={navigate} />
     </>
   );
 }

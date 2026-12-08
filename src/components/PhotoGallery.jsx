@@ -20,7 +20,7 @@ export function PhotoGallery() {
     setLightboxIndex((prev) => (prev + 1) % visibleItems.length);
 
   return (
-    <section className="section section--white" id="gallery">
+    <section className="section section--white page-section" id="gallery">
       <div className="container">
         <SectionHeader
           center
@@ -75,7 +75,6 @@ export function PhotoGallery() {
                 loading="lazy"
               />
               <figcaption className="gallery-item__caption">
-                <span className="gallery-item__cat">{item.tag}</span>
                 <span className="gallery-item__title">{item.title}</span>
               </figcaption>
             </Reveal>
