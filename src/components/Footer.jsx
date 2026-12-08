@@ -5,7 +5,7 @@ import {
   LEGAL_PAGES,
   NAV_PAGES,
 } from '../data/profileData';
-import { assetUrl, routeUrl } from '../utils/assets';
+import { routeUrl } from '../utils/assets';
 
 export function Footer({ onNavigate }) {
   const go = (e, path) => {
@@ -38,7 +38,7 @@ export function Footer({ onNavigate }) {
             <ul>
               {NAV_PAGES.map((link) => (
                 <li key={link.path}>
-                  <a href={link.path} onClick={(e) => go(e, link.path)}>
+                  <a href={routeUrl(link.path)} onClick={(e) => go(e, link.path)}>
                     {link.mobileLabel}
                   </a>
                 </li>
@@ -47,20 +47,18 @@ export function Footer({ onNavigate }) {
           </div>
 
           <div>
-            <h4>Connect &amp; Legal</h4>
+            <h4>Connect &amp; Office</h4>
             <ul>
               <li>H.No. 4-1-1/8/26/6, Guru Nagar Colony</li>
               <li>Sadashivpet, Sangareddy, Telangana – 502291</li>
               <li>
                 <a href={CONTACT_INFO.phoneHref}>{CONTACT_INFO.phoneDisplay}</a>
               </li>
-              {LEGAL_PAGES.map((page) => (
-                <li key={page.path} className="footer__credit-item">
-                  <a href={page.path} onClick={(e) => go(e, page.path)}>
-                    {page.label} &rarr;
-                  </a>
-                </li>
-              ))}
+              <li className="footer__credit-item">
+                <a href={routeUrl('/contact')} onClick={(e) => go(e, '/contact')}>
+                  Connect with PMR &rarr;
+                </a>
+              </li>
             </ul>
           </div>
         </div>
@@ -70,13 +68,14 @@ export function Footer({ onNavigate }) {
             &copy; 2026 {CONTACT_INFO.name} · Sadashivpet, Sangareddy, Telangana.
           </span>
           <span>
-            <a href={routeUrl('/copyright')} onClick={(e) => go(e, '/copyright')}>
-              Copyright Notice
-            </a>{' '}
-            ·{' '}
-            <a href={assetUrl('/sitemap.xml')} target="_blank" rel="noopener noreferrer">
-              Sitemap
-            </a>
+            {LEGAL_PAGES.map((page, index) => (
+              <span key={page.path}>
+                {index > 0 && ' · '}
+                <a href={routeUrl(page.path)} onClick={(e) => go(e, page.path)}>
+                  {page.label} &rarr;
+                </a>
+              </span>
+            ))}
           </span>
         </div>
       </div>

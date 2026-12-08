@@ -32,7 +32,11 @@ jobs:
         run: |
           test -f dist/index.html
           test -f dist/404.html
+          test -f dist/favicon.ico
+          test -f dist/site.webmanifest
           test -f dist/robots.txt
           test -f dist/sitemap.xml
+          test -f dist/llms.txt
+          test -f dist/llms-full.txt
           test -f dist/assets/icons/favicon.png
           test -f dist/assets/images/raju-portrait.webp

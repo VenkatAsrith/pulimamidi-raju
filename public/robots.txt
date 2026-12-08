@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://pulimamidiraju.in/sitemap.xml
+# LLMs Markdown Index: https://pulimamidiraju.in/llms.txt
+# LLMs Full Profile: https://pulimamidiraju.in/llms-full.txt

@@ -21,7 +21,7 @@ A modern, multi-page responsive **React + Vite** leadership portfolio presenting
 - **Clean Editorial Horizontal Timeline:** Removed redundant time/badge tags and repetitive vertical AI-slop cards in favor of a pinned GSAP `ScrollTrigger` horizontal rail with interactive year-scrubber controls.
 - **No Unwanted Boilerplate or Clutter:** Removed floating card-corner pill tags over photos, generic contact forms, social links from the Contact page, YouTube links, and unverified dossier/legal badges.
 - **Preserved Saffron & Ivory Design System:** Warm Ivory (`#FFF9EF`), Pure White (`#FFFFFF`), Soft Gold (`#C9A45C`), Light Beige (`#F4EBDD`), Charcoal (`#252525`), and Deep Saffron (`#D97706`).
-- **Portrait Branding & SEO:** Circular portrait tab favicon (`public/assets/icons/favicon.png`), navbar portrait avatar, expanded `<meta name="keywords">`, and JSON-LD `Person` schema.
+- **Portrait Branding, Search & AI Agent Discovery:** Multi-resolution circular portrait favicons (`public/favicon.ico`, PNG icons, `public/site.webmanifest`), expanded `<meta name="keywords">` + geo tags, JSON-LD `@graph` (`Person` + `WebSite` + `ProfilePage`), XML sitemap (`public/sitemap.xml`), and structured Markdown dossiers (`public/llms.txt` & `public/llms-full.txt`) for AI agents and search indexers.
 
 ## Setup & Deployment
 
@@ -30,11 +30,13 @@ npm install
 npm run dev       # Local development server
 npm run build     # Production bundle into dist/
 npm run preview   # Preview production build
+npx wrangler deploy --dry-run  # Validate Cloudflare Workers Static Assets config
 ```
 
-### GitHub Actions CI & Pages Deployment
-- `.github/workflows/ci.yml` — Runs `npm ci`, `npm run build`, and verifies `dist/` output on pushes and pull requests to `main`.
-- `.github/workflows/deploy-pages.yml` — Builds and deploys `dist/` to GitHub Pages on pushes to `main` or manual dispatch.
+### CI/CD Workflows
+- `.github/workflows/ci.yml` — Runs `npm ci`, `npm run build`, and verifies `dist/` output (`index.html`, `favicon.ico`, `sitemap.xml`, `llms.txt`, `llms-full.txt`) on pushes and pull requests to `main`.
+- `.github/workflows/deploy-cloudflare.yml` & `wrangler.jsonc` — Cloudflare Workers Static Assets (`not_found_handling: "single-page-application"`, observability logs & traces) deployment workflow.
+- `.github/workflows/deploy-pages.yml` — Builds and deploys `dist/` with dynamic `VITE_BASE_PATH` to GitHub Pages on pushes to `main`.
 
 ## Credits
 

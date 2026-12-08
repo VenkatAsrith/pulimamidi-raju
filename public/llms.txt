@@ -1,0 +1,35 @@
+# Sri Pulimamidi Raju (PMR)
+
+> Official public leadership portfolio of **Sri Pulimamidi Raju (PMR)** — public leader, community servant, Mudiraj Sangam Sangareddy District President, former 12th Ward Councillor of Sadashivpet, founder of PMR Developer Infrastructure, and Chairman of PMR Foundation across Sadashivpet and Sangareddy District, Telangana, India.
+
+## Quick Facts
+
+- **Full Name:** Sri Pulimamidi Raju (PMR)
+- **Date of Birth:** 15 December 1980
+- **Birthplace:** Pathakeri, Sadashivpet Mandal, Sangareddy District, Telangana, India
+- **Parents:** Late Sri Pulimamidi Mallaiah & Smt. Pulimamidi Bhagamma
+- **Education:** SSC (1995–1996), Zilla Parishad Boys’ High School, Sadashivpet
+- **Entrepreneurship:** Founder, PMR Developer Infrastructure
+- **Community Leadership:** Sangareddy District President, Mudiraj Sangam (elected 2021); President, Five-Constituency Mudiraj Sangham (Sangareddy, Patancheru, Andole, Zaheerabad, Narayankhed)
+- **Municipal Role:** Elected 12th Ward Councillor, Sadashivpet Municipality (2020)
+- **Political Journey:** BRS entry (2013); BJP candidate for Sangareddy Assembly (Nov 2023, 20,921 votes / 11.16%); joined Indian National Congress (April 2024)
+- **Camp Office & Permanent Address:** H.No. 4-1-1/8/26/6, Guru Nagar Colony, Sadashivpet Village & Mandal, Sangareddy District, Telangana – 502291
+- **Direct Phone:** `+91 83176 71751` (`8317671751`)
+
+## Website Pages
+
+- [Home](https://pulimamidiraju.in/): Introduction, hero portrait, impact metrics across Sadashivpet & Sangareddy, and section overview.
+- [About & Community Leadership](https://pulimamidiraju.in/about): Pathakeri roots, biodata, PMR Developer Infrastructure, and Mudiraj Sangam Five-Constituency stewardship.
+- [Vision & Priorities](https://pulimamidiraju.in/vision): Dedicated development priorities for **Education**, the **Health Sector**, and regional civic infrastructure.
+- [Chronological Journey](https://pulimamidiraju.in/journey): Interactive milestone timeline from 1995–1996 to 2026.
+- [Social Service & Interfaith Harmony](https://pulimamidiraju.in/service): PMR Foundation clean water, permanent Annadanam, Kambala hall, disability autos, Vaikuntha chariots, 54-ft NH-65 Maddikunta Sri Hanuman Statue, temple preservation, and mosque & church support.
+- [Photo Gallery](https://pulimamidiraju.in/gallery): Public meetings, community seva, cultural & tribute photographs.
+- [Media & Social Presence](https://pulimamidiraju.in/media): Press coverage (`NewsPage`, `Aadab Hyderabad`, `Telangana Today`, `TNIE`), Facebook, and Instagram.
+- [Connect](https://pulimamidiraju.in/contact): Direct phone (`8317671751`) and Guru Nagar Colony, Sadashivpet camp office details.
+- [Developers, Design & Research](https://pulimamidiraju.in/developers): Technical, visual design, and biographical research team credits.
+- [Copyright & Attribution](https://pulimamidiraju.in/copyright): Ownership, photo attribution, and editorial verification standards.
+
+## Extended Markdown Profile
+
+- [Full Dossier (`llms-full.txt`)](https://pulimamidiraju.in/llms-full.txt): Complete structured facts, impact metrics, chronological events, media citations, and regional coverage for AI agents and search indexers.
+- [XML Sitemap](https://pulimamidiraju.in/sitemap.xml): Machine-readable index of all routes and curated photographs.
