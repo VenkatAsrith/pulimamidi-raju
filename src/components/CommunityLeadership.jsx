@@ -1,4 +1,5 @@
 import { COMMUNITY_LEADERSHIP_PILLARS } from '../data/profileData';
+import { assetUrl } from '../utils/assets';
 import { Reveal, SectionHeader } from './SectionHeader';
 
 export function CommunityLeadership() {
@@ -14,7 +15,7 @@ export function CommunityLeadership() {
         <div className="leadership-banner reveal">
           <div className="leadership-banner__photo">
             <img
-              src="/assets/images/public-meeting-02.webp"
+              src={assetUrl('/assets/images/public-meeting-02.webp')}
               alt="Sangareddy District Mudiraj Sangam awareness convention led by Sri Pulimamidi Raju"
               width="1400"
               height="721"

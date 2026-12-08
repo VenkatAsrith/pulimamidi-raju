@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 import { HERO_FACTS } from '../data/profileData';
+import { assetUrl } from '../utils/assets';
 import { LocationPinIcon } from './Icons';
 
 export function Hero({ onNavigate }) {
@@ -86,7 +87,7 @@ export function Hero({ onNavigate }) {
         <div className="hero__visual">
           <div className="portrait-frame">
             <img
-              src="/assets/images/raju-portrait.webp"
+              src={assetUrl('/assets/images/raju-portrait.webp')}
               alt="Portrait of Sri Pulimamidi Raju greeting with folded hands in white linen attire"
               width="954"
               height="1280"

@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
+import { assetUrl } from '../utils/assets';
 
 const WORDS = ['Sri', 'Pulimamidi', 'Raju'];
 
@@ -56,7 +57,7 @@ export function Preloader() {
     <div className="preloader" ref={rootRef} aria-hidden="true">
       <div className="preloader__inner">
         <div className="preloader__avatar">
-          <img src="/assets/images/raju-portrait.webp" alt="" width="72" height="72" />
+          <img src={assetUrl('/assets/images/raju-portrait.webp')} alt="" width="72" height="72" />
         </div>
         <div className="preloader__title">
           {WORDS.map((word) => (

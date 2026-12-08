@@ -20,6 +20,7 @@ import { RegionalIdentity } from './components/RegionalIdentity';
 import { ScrollProgress } from './components/ScrollProgress';
 import { SocialPresence } from './components/SocialPresence';
 import { VisionPriorities } from './components/VisionPriorities';
+import { routeUrl, stripBasePath } from './utils/assets';
 
 const PAGE_TITLES = {
   '/': 'Sri Pulimamidi Raju (PMR) — Public Leader | Sadashivpet & Sangareddy, Telangana',
@@ -35,20 +36,31 @@ const PAGE_TITLES = {
 };
 
 function normalizePath(rawPath) {
-  if (!rawPath || rawPath === '/index.html') return '/';
-  const cleaned = rawPath.replace(/\/+$/, '');
+  const stripped = stripBasePath(rawPath || '/');
+  if (!stripped || stripped === '/index.html') return '/';
+  const cleaned = stripped.replace(/\/+$/, '');
   return cleaned || '/';
 }
 
+function getInitialPath() {
+  if (typeof window === 'undefined') return '/';
+  const params = new URLSearchParams(window.location.search);
+  const redirected = params.get('p');
+  if (redirected) {
+    const clean = normalizePath(redirected);
+    window.history.replaceState({}, '', routeUrl(clean));
+    return clean;
+  }
+  return normalizePath(window.location.pathname);
+}
+
 export default function App() {
-  const [currentPath, setCurrentPath] = useState(() =>
-    typeof window !== 'undefined' ? normalizePath(window.location.pathname) : '/'
-  );
+  const [currentPath, setCurrentPath] = useState(getInitialPath);
 
   const navigate = useCallback((to) => {
     const next = normalizePath(to);
     if (next !== currentPath) {
-      window.history.pushState({}, '', next);
+      window.history.pushState({}, '', routeUrl(next));
       setCurrentPath(next);
     }
     window.scrollTo({ top: 0, behavior: 'smooth' });

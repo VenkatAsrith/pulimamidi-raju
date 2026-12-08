@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { assetUrl } from '../utils/assets';
 
 const BLANK_IMG =
   'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
@@ -60,7 +61,7 @@ export function Lightbox({ items, currentIndex, onClose, onPrev, onNext }) {
         <img
           className="lightbox__img"
           id="lb-img"
-          src={currentItem ? currentItem.src : BLANK_IMG}
+          src={currentItem ? assetUrl(currentItem.src) : BLANK_IMG}
           alt={currentItem ? currentItem.alt : ''}
         />
         <div className="lightbox__bar">

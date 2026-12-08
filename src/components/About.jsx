@@ -1,4 +1,5 @@
 import { BIODATA_SPECS } from '../data/profileData';
+import { assetUrl } from '../utils/assets';
 import { Reveal, SectionHeader } from './SectionHeader';
 
 export function About() {
@@ -15,7 +16,7 @@ export function About() {
           <Reveal className="about-media">
             <div className="about-photo-card">
               <img
-                src="/assets/images/raju-about-portrait.webp"
+                src={assetUrl('/assets/images/raju-about-portrait.webp')}
                 alt="Sri Pulimamidi Raju in traditional white attire with tilak and folded hands"
                 width="1000"
                 height="1107"
@@ -26,7 +27,7 @@ export function About() {
             <div className="about-split-photos">
               <div className="full-length-box">
                 <img
-                  src="/assets/images/raju-full-length.webp"
+                  src={assetUrl('/assets/images/raju-full-length.webp')}
                   alt="Full-length portrait of Sri Pulimamidi Raju waving to community members"
                   width="352"
                   height="708"

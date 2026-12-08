@@ -1,4 +1,5 @@
 import { REGION_PLACES } from '../data/profileData';
+import { assetUrl } from '../utils/assets';
 import { Reveal, SectionHeader } from './SectionHeader';
 
 export function RegionalIdentity() {
@@ -76,7 +77,7 @@ export function RegionalIdentity() {
           <Reveal className="region-photos">
             <figure className="region-photo-frame">
               <img
-                src="/assets/images/hanuman-statue-project.webp"
+                src={assetUrl('/assets/images/hanuman-statue-project.webp')}
                 alt="Community organizers standing before the 54-foot Hanuman statue under construction at Maddikunta X Road, Sadashivpet"
                 width="1400"
                 height="921"
@@ -89,7 +90,7 @@ export function RegionalIdentity() {
 
             <figure className="region-photo-frame">
               <img
-                src="/assets/images/public-meeting-02.webp"
+                src={assetUrl('/assets/images/public-meeting-02.webp')}
                 alt="Sangareddy District Mudiraj Sangam awareness conference led by Sri Pulimamidi Raju"
                 width="1400"
                 height="721"

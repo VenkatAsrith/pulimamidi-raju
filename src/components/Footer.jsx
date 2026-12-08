@@ -5,6 +5,7 @@ import {
   LEGAL_PAGES,
   NAV_PAGES,
 } from '../data/profileData';
+import { assetUrl, routeUrl } from '../utils/assets';
 
 export function Footer({ onNavigate }) {
   const go = (e, path) => {
@@ -69,11 +70,11 @@ export function Footer({ onNavigate }) {
             &copy; 2026 {CONTACT_INFO.name} · Sadashivpet, Sangareddy, Telangana.
           </span>
           <span>
-            <a href="/copyright" onClick={(e) => go(e, '/copyright')}>
+            <a href={routeUrl('/copyright')} onClick={(e) => go(e, '/copyright')}>
               Copyright Notice
             </a>{' '}
             ·{' '}
-            <a href="/sitemap.xml" target="_blank" rel="noopener noreferrer">
+            <a href={assetUrl('/sitemap.xml')} target="_blank" rel="noopener noreferrer">
               Sitemap
             </a>
           </span>

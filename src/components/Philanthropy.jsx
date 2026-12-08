@@ -1,4 +1,5 @@
 import { PHILANTHROPY_INITIATIVES } from '../data/profileData';
+import { assetUrl } from '../utils/assets';
 import { Reveal, SectionHeader } from './SectionHeader';
 
 export function Philanthropy() {
@@ -16,7 +17,7 @@ export function Philanthropy() {
             <Reveal as="article" className="engage-card" key={item.title}>
               <div className="engage-card__media">
                 <img
-                  src={item.image}
+                  src={assetUrl(item.image)}
                   alt={item.alt}
                   width={item.width}
                   height={item.height}

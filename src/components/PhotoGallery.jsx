@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { GALLERY_FILTERS, GALLERY_ITEMS } from '../data/profileData';
+import { assetUrl } from '../utils/assets';
 import { Lightbox } from './Lightbox';
 import { Reveal, SectionHeader } from './SectionHeader';
 
@@ -68,7 +69,7 @@ export function PhotoGallery() {
               }}
             >
               <img
-                src={item.src}
+                src={assetUrl(item.src)}
                 alt={item.alt}
                 width={item.width}
                 height={item.height}

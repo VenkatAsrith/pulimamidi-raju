@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { FACEBOOK_URL, INSTAGRAM_URL, NAV_PAGES } from '../data/profileData';
+import { assetUrl, routeUrl } from '../utils/assets';
 import { CloseIcon, FacebookIcon, InstagramIcon, MenuIcon } from './Icons';
 
 export function Navbar({ currentPath, onNavigate }) {
@@ -56,14 +57,14 @@ export function Navbar({ currentPath, onNavigate }) {
         <div className="container navbar__inner">
           <a
             className="brand"
-            href="/"
+            href={routeUrl('/')}
             aria-label="Pulimamidi Raju Home"
             onClick={(e) => handleLinkClick(e, '/')}
           >
             <span className="brand__avatar-wrap">
               <img
                 className="brand__avatar"
-                src="/assets/images/raju-portrait.webp"
+                src={assetUrl('/assets/images/raju-portrait.webp')}
                 alt="Sri Pulimamidi Raju"
                 width="42"
                 height="42"
@@ -80,7 +81,7 @@ export function Navbar({ currentPath, onNavigate }) {
               {NAV_PAGES.map((link) => (
                 <li key={link.path}>
                   <a
-                    href={link.path}
+                    href={routeUrl(link.path)}
                     className={currentPath === link.path ? 'is-active' : ''}
                     onClick={(e) => handleLinkClick(e, link.path)}
                   >
@@ -143,7 +144,7 @@ export function Navbar({ currentPath, onNavigate }) {
                 <span className="brand__avatar-wrap">
                   <img
                     className="brand__avatar"
-                    src="/assets/images/raju-portrait.webp"
+                    src={assetUrl('/assets/images/raju-portrait.webp')}
                     alt="Sri Pulimamidi Raju"
                     width="36"
                     height="36"
@@ -166,7 +167,7 @@ export function Navbar({ currentPath, onNavigate }) {
               {NAV_PAGES.map((link) => (
                 <li key={link.path}>
                   <a
-                    href={link.path}
+                    href={routeUrl(link.path)}
                     className={currentPath === link.path ? 'is-active' : ''}
                     onClick={(e) => handleLinkClick(e, link.path)}
                   >

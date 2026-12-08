@@ -4,7 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>404 — Page Not Found | Sri Pulimamidi Raju</title>
-  <link rel="icon" type="image/png" sizes="64x64" href="/assets/icons/favicon.png" />
+  <link rel="icon" type="image/png" sizes="64x64" href="./assets/icons/favicon.png" />
+  <script>
+    (function () {
+      var l = window.location;
+      var parts = l.pathname.split('/').filter(Boolean);
+      if (parts.length > 0 && parts[0] === 'pulimamidi-raju') {
+        var sub = '/' + parts.slice(1).join('/');
+        l.replace(l.protocol + '//' + l.host + '/pulimamidi-raju/?p=' + encodeURIComponent(sub || '/') + (l.hash || ''));
+      }
+    })();
+  </script>
   <style>
     body {
       margin: 0;
@@ -59,7 +69,7 @@
     <span class="code">404 · Page Not Found</span>
     <h1>Return to Home</h1>
     <p>The page you requested could not be found. Continue exploring the public leadership portfolio of Sri Pulimamidi Raju.</p>
-    <a href="/">Return Home</a>
+    <a href="./">Return Home</a>
   </div>
 </body>
 </html>

@@ -1,4 +1,5 @@
 import { MEDIA_ARTICLES } from '../data/profileData';
+import { assetUrl } from '../utils/assets';
 import { Reveal, SectionHeader } from './SectionHeader';
 
 export function MediaNews() {
@@ -16,7 +17,7 @@ export function MediaNews() {
             <Reveal as="article" className="news-card" key={article.url}>
               <div className="news-card__thumb">
                 <img
-                  src={article.image}
+                  src={assetUrl(article.image)}
                   alt={article.alt}
                   width={article.width}
                   height={article.height}

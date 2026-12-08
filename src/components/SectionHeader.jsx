@@ -1,4 +1,5 @@
 import { useRevealOnScroll } from '../hooks/useRevealOnScroll';
+import { assetUrl } from '../utils/assets';
 import { AnimatedHeadline } from './AnimatedText';
 
 export function Reveal({ as: Tag = 'div', className = '', children, ...rest }) {
@@ -16,7 +17,7 @@ export function SectionHeader({ eyebrow, title, subtitle, center = false }) {
       <span className="eyebrow">{eyebrow}</span>
       <AnimatedHeadline as="h2" className="section-title" text={title} />
       <p className="section-subtitle">{subtitle}</p>
-      <img className="lotus-rule" src="/assets/icons/lotus-divider.svg" alt="" width="48" height="20" />
+      <img className="lotus-rule" src={assetUrl('/assets/icons/lotus-divider.svg')} alt="" width="48" height="20" />
     </Reveal>
   );
 }

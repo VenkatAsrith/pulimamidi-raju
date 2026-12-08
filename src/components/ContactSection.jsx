@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { CONTACT_INFO } from '../data/profileData';
+import { assetUrl } from '../utils/assets';
 import { LocationPinIcon, PhoneIcon } from './Icons';
 import { Reveal, SectionHeader } from './SectionHeader';
 
@@ -32,7 +33,7 @@ export function ContactSection() {
           <Reveal className="connect-hero-card">
             <div className="connect-hero-card__avatar">
               <img
-                src="/assets/images/raju-portrait.webp"
+                src={assetUrl('/assets/images/raju-portrait.webp')}
                 alt="Sri Pulimamidi Raju"
                 width="140"
                 height="188"
