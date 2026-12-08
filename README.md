@@ -12,7 +12,7 @@ A modern, multi-page responsive **React + Vite** leadership portfolio presenting
 - `/gallery` — **Photo Gallery**: Filterable masonry gallery with keyboard-accessible lightbox.
 - `/media` — **Media & Social**: Reverse-chronological press coverage plus Instagram and Facebook channels.
 - `/contact` — **Connect**: Direct connect with Sri Pulimamidi Raju (`8317671751` / `+91 83176 71751`) and Guru Nagar Colony, Sadashivpet camp office details.
-- `/developers` — **Developers & Research**: Dedicated credits page for Lead Developer Venkat Asrith and Research & Author Sunny Pendela.
+- `/developers` — **Developers, Design & Research**: Dedicated credits page for Lead Developer Venkat Asrith and Website Designer, Research & Author Sunny Pendela.
 - `/copyright` — **Copyright & Attribution**: Official copyright notice, authentic photography attribution, and editorial standards.
 - `*` — **404 Page Not Found**: In-app `NotFound` component and static `public/404.html` fallback.
 
@@ -39,4 +39,4 @@ npm run preview   # Preview production build
 ## Credits
 
 - **Lead Developer:** [Venkat Asrith](https://www.linkedin.com/in/venkatasrith)
-- **Research & Author:** [Sunny Pendela](https://www.linkedin.com/in/sunny-pendela/)
+- **Website Designer, Research & Author:** [Sunny Pendela](https://www.linkedin.com/in/sunny-pendela/)

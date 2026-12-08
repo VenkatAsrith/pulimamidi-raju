@@ -3,9 +3,9 @@ import { Reveal, SectionHeader } from './SectionHeader';
 
 const TECH_PILLARS = [
   {
-    title: 'MERN-Oriented Modular React Architecture',
+    title: 'Modular React 18 & Vite 6 Architecture',
     detail:
-      'Engineered with React 18, Vite 6, structured data separation, and client-side multi-page routing for fast, zero-lag navigation across devices.',
+      'Engineered with React 18, Vite 6, structured data separation, and client-side multi-page routing for fast, smooth navigation across devices.',
   },
   {
     title: 'GSAP ScrollTrigger & Typography Motion',
@@ -13,14 +13,14 @@ const TECH_PILLARS = [
       'Features a warm-ivory preloader, word-level headline reveals, scroll-triggered numeric counters, and a pinned horizontal chronology rail.',
   },
   {
-    title: 'Optimized Media & Responsive Precision',
+    title: 'UI/UX Design & Responsive Precision',
     detail:
-      '25 locally curated WebP photographs, portrait favicon, custom NH-65 regional SVG schematic, and zero horizontal overflow from 360px mobile to 1440px+ desktop.',
+      'Designed with a refined saffron-and-ivory palette, 25 locally curated WebP photographs, portrait favicon, custom NH-65 regional SVG schematic, and zero horizontal overflow across viewports.',
   },
   {
-    title: 'Automated CI/CD & Production Audit',
+    title: 'SEO Sitemap & Automated CI/CD',
     detail:
-      'Includes GitHub Actions build verification, automated GitHub Pages deployment, structured JSON-LD Person metadata, and custom 404 route handling.',
+      'Includes a complete XML sitemap mapping Pulimamidi Raju, Sadashivpet, and Sangareddy routes, JSON-LD Person metadata, custom 404 handling, and GitHub Actions deployment.',
   },
 ];
 
@@ -32,9 +32,9 @@ export function DevelopersPage({ onNavigate }) {
       <div className="container">
         <SectionHeader
           center
-          eyebrow="Engineering & Research"
-          title="Developers & Editorial Credits"
-          subtitle="Built with modern MERN-stack craftsmanship, verified public-record research, and authentic regional storytelling for Sri Pulimamidi Raju."
+          eyebrow="Engineering, Design & Research"
+          title="Developers, Design & Editorial Credits"
+          subtitle="Built with modern frontend craftsmanship, dedicated website design, verified public-record research, and authentic regional storytelling for Sri Pulimamidi Raju."
         />
 
         <div className="team-grid">

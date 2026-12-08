@@ -1,6 +1,5 @@
 import {
   CONTACT_INFO,
-  DEVELOPER_CREDITS,
   FACEBOOK_URL,
   INSTAGRAM_URL,
   LEGAL_PAGES,
@@ -67,31 +66,15 @@ export function Footer({ onNavigate }) {
 
         <div className="footer__bottom">
           <span>
-            &copy; 2026 {CONTACT_INFO.name} · Sadashivpet, Sangareddy, Telangana.{' '}
-            <a href="/copyright" onClick={(e) => go(e, '/copyright')}>
-              Copyright Notice
-            </a>
+            &copy; 2026 {CONTACT_INFO.name} · Sadashivpet, Sangareddy, Telangana.
           </span>
           <span>
-            Lead Developer:{' '}
-            <a
-              href={DEVELOPER_CREDITS.leadDeveloper.url}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {DEVELOPER_CREDITS.leadDeveloper.name}
-            </a>{' '}
-            · Research &amp; Author:{' '}
-            <a
-              href={DEVELOPER_CREDITS.researcher.url}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {DEVELOPER_CREDITS.researcher.name}
+            <a href="/copyright" onClick={(e) => go(e, '/copyright')}>
+              Copyright Notice
             </a>{' '}
             ·{' '}
-            <a href="/developers" onClick={(e) => go(e, '/developers')}>
-              Credits Page
+            <a href="/sitemap.xml" target="_blank" rel="noopener noreferrer">
+              Sitemap
             </a>
           </span>
         </div>

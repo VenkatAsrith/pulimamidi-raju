@@ -28,9 +28,9 @@ export function CopyrightPage({ onNavigate }) {
           </Reveal>
 
           <Reveal className="legal-card">
-            <h3>3. Editorial &amp; Research Integrity</h3>
+            <h3>3. Website Design, Research &amp; Editorial Integrity</h3>
             <p>
-              Biographical milestones, community leadership roles, and social initiatives presented on this site are authored and verified from publicly documented records. Researched and authored by{' '}
+              Biographical milestones, community leadership roles, and social initiatives presented on this site are authored and verified from publicly documented records. Website design, research, and authoring by{' '}
               <a
                 href={DEVELOPER_CREDITS.researcher.url}
                 target="_blank"
@@ -45,7 +45,7 @@ export function CopyrightPage({ onNavigate }) {
           <Reveal className="legal-card">
             <h3>4. Engineering &amp; Office Contact</h3>
             <p>
-              Designed and engineered by Lead Developer{' '}
+              Engineered by Lead Developer{' '}
               <a
                 href={DEVELOPER_CREDITS.leadDeveloper.url}
                 target="_blank"

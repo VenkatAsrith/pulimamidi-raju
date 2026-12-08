@@ -14,15 +14,15 @@ export const DEVELOPER_CREDITS = {
   leadDeveloper: {
     name: 'Venkat Asrith',
     role: 'Lead Developer',
-    stack: 'MERN-Based Web Architecture, React 18, GSAP & Responsive UI Engineering',
-    bio: 'Led the end-to-end architecture, component design, scroll-triggered horizontal timeline engineering, WebP asset optimization, and CI/CD deployment pipeline.',
+    stack: 'React 18, Vite 6, GSAP Motion & Responsive Web Engineering',
+    bio: 'Led the end-to-end frontend architecture, modular React components, scroll-triggered horizontal timeline engineering, WebP asset optimization, and CI/CD deployment pipeline.',
     url: 'https://www.linkedin.com/in/venkatasrith',
   },
   researcher: {
     name: 'Sunny Pendela',
-    role: 'Research & Author',
-    stack: 'Biographical Research, Fact Verification & Editorial Authoring',
-    bio: 'Conducted comprehensive public-record research, timeline verification, regional news curation, and structured biographical authoring for Sadashivpet and Sangareddy.',
+    role: 'Website Designer, Research & Author',
+    stack: 'UI/UX Website Design, Biographical Research & Editorial Authoring',
+    bio: 'Led website design direction and visual styling alongside comprehensive public-record research, timeline verification, regional news curation, and structured biographical authoring for Sadashivpet and Sangareddy.',
     url: 'https://www.linkedin.com/in/sunny-pendela/',
   },
 };
@@ -39,7 +39,7 @@ export const NAV_PAGES = [
 ];
 
 export const LEGAL_PAGES = [
-  { path: '/developers', label: 'Developers & Research' },
+  { path: '/developers', label: 'Developers, Design & Research' },
   { path: '/copyright', label: 'Copyright & Attribution' },
 ];
 

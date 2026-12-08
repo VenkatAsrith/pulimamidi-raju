@@ -1,9 +1,145 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <!-- Home: Sri Pulimamidi Raju (PMR) - Sadashivpet & Sangareddy, Telangana -->
   <url>
     <loc>https://pulimamidiraju.in/</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://pulimamidiraju.in/assets/images/raju-portrait.webp</image:loc>
+      <image:title>Sri Pulimamidi Raju (PMR) — Sadashivpet &amp; Sangareddy Public Leader</image:title>
+      <image:caption>Official leadership portrait of Sri Pulimamidi Raju (PMR) from Pathakeri, Sadashivpet, Sangareddy District, Telangana — Mudiraj Sangam Sangareddy District President, former 12th Ward Councillor, PMR Foundation Chairman, Education &amp; Healthcare advocate.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pulimamidiraju.in/assets/images/raju-full-length.webp</image:loc>
+      <image:title>Pulimamidi Raju — Sangareddy &amp; Sadashivpet Public Service Portfolio</image:title>
+      <image:caption>Public impact overview across 30–40 Sadashivpet villages, NH-65 Maddikunta Sri Hanuman Statue, temple preservation, and regional social service.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- About & Community Leadership: Early Life, Pathakeri, PMR Developer Infrastructure, Mudiraj Sangam -->
+  <url>
+    <loc>https://pulimamidiraju.in/about</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pulimamidiraju.in/assets/images/raju-about-portrait.webp</image:loc>
+      <image:title>Pulimamidi Raju Early Life &amp; Biodata — Pathakeri, Sadashivpet</image:title>
+      <image:caption>Born 15 December 1980 to Sri Pulimamidi Mallaiah and Smt. Pulimamidi Bhagamma in Pathakeri, Sadashivpet Mandal, Sangareddy; Zilla Parishad Boys High School Sadashivpet (1995–1996); Founder of PMR Developer Infrastructure.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pulimamidiraju.in/assets/images/community-felicitation-01.webp</image:loc>
+      <image:title>Mudiraj Sangam Sangareddy District &amp; Five-Constituency Leadership</image:title>
+      <image:caption>Pulimamidi Raju serving as Mudiraj Sangam Sangareddy District President (elected 2021) and Five-Constituency Mudiraj Sangham leader across Sangareddy, Patancheru, Andole, Zaheerabad, and Narayankhed.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Vision & Priorities: Education, Health Sector, Civic Infrastructure -->
+  <url>
+    <loc>https://pulimamidiraju.in/vision</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pulimamidiraju.in/assets/images/public-meeting-01.webp</image:loc>
+      <image:title>Pulimamidi Raju Vision — Education &amp; Health Sector in Sadashivpet &amp; Sangareddy</image:title>
+      <image:caption>Dedicated priorities for strengthening government schools, rural youth educational readiness, Sangareddy Government Hospital water and sanitation facilities, maternal health outreach, and civic infrastructure.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Chronological Political & Public Journey (1995-2026) -->
+  <url>
+    <loc>https://pulimamidiraju.in/journey</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pulimamidiraju.in/assets/images/political-milestone-2024.webp</image:loc>
+      <image:title>Pulimamidi Raju Political Journey Timeline — Sadashivpet &amp; Sangareddy</image:title>
+      <image:caption>Milestones from ZP High School Sadashivpet (1995–1996), entry into BRS Party (2013), 12th Ward Councillor Sadashivpet (2020), Mudiraj Sangam Sangareddy District President (2021), 2023 Sangareddy Assembly BJP candidacy, and 2024–2026 regional leadership.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Social Service, Philanthropy, Cultural & Interfaith Harmony, Regional NH-65 Identity -->
+  <url>
+    <loc>https://pulimamidiraju.in/service</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://pulimamidiraju.in/assets/images/hanuman-statue-project.webp</image:loc>
+      <image:title>54-Foot Sri Hanuman Statue NH-65 Maddikunta &amp; Temple Preservation</image:title>
+      <image:caption>54-foot Sri Hanuman Statue project near Maddikunta on NH-65 (Rs 3.5 Crore), Rs 1 Crore+ temple preservation across Sadashivpet, support for 10 village mosques (Rs 10 Lakh each), and local church community support.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pulimamidiraju.in/assets/images/community-event-01.webp</image:loc>
+      <image:title>PMR Foundation Philanthropy — Sadashivpet &amp; Sangareddy Seva</image:title>
+      <image:caption>Sangareddy Government Hospital purified water plant, borewells across 30–40 villages (Rs 40 Lakh), permanent Annadanam building, Kambala wedding function hall, electric autos for differently abled citizens, 8 Vaikuntha chariots, and COVID-19 relief.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Photo Gallery: Sadashivpet, Sangareddy & Devotional Moments -->
+  <url>
+    <loc>https://pulimamidiraju.in/gallery</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pulimamidiraju.in/assets/images/gallery-01.webp</image:loc>
+      <image:title>Sri Pulimamidi Raju Photo Gallery — Sadashivpet &amp; Sangareddy</image:title>
+      <image:caption>Curated photographs of public meetings, Mudiraj Sangam programmes, devotional visits, Tuljapur Bhavani darshan, Diwali puja, and community outreach across Sangareddy District.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pulimamidiraju.in/assets/images/devotional-diwali-puja.webp</image:loc>
+      <image:title>Devotional Diwali Puja &amp; Cultural Gatherings — Sadashivpet</image:title>
+      <image:caption>Traditional devotional observance and festival gatherings led by Sri Pulimamidi Raju in Sadashivpet, Sangareddy.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Media, News Coverage & Official Social Channels (Instagram & Facebook) -->
+  <url>
+    <loc>https://pulimamidiraju.in/media</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pulimamidiraju.in/assets/images/news-collector-vijayadashami-2026.webp</image:loc>
+      <image:title>Pulimamidi Raju News &amp; Media Updates — Sangareddy Press Coverage</image:title>
+      <image:caption>News coverage from Telangana Today, The New Indian Express, Aadab Hyderabad, and NewsPage covering Vijayadashami Collector courtesy call, Panduga Sayanna Jayanthi, Navratri Annadanam, and Sadashivpet market committee felicitation.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Direct Connect with Sri Pulimamidi Raju: Sadashivpet Camp Office & Phone 8317671751 -->
+  <url>
+    <loc>https://pulimamidiraju.in/contact</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://pulimamidiraju.in/assets/images/community-interaction-01.webp</image:loc>
+      <image:title>Connect with Sri Pulimamidi Raju — Sadashivpet Camp Office (8317671751)</image:title>
+      <image:caption>Direct phone contact +91 83176 71751 and Guru Nagar Colony, Sadashivpet Village &amp; Mandal, Sangareddy District, Telangana 502291 camp office address.</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Developers, Design & Editorial Research Credits -->
+  <url>
+    <loc>https://pulimamidiraju.in/developers</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!-- Copyright & Public Information Attribution -->
+  <url>
+    <loc>https://pulimamidiraju.in/copyright</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
   </url>
 </urlset>
