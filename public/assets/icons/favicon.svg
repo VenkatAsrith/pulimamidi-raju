@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Pulimamidi Raju Monogram">
+  <defs>
+    <linearGradient id="saffronGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#C9A45C"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#FFF9EF"/>
+  <rect x="3" y="3" width="58" height="58" rx="13" fill="none" stroke="url(#saffronGold)" stroke-width="2"/>
+  <circle cx="32" cy="13" r="2.2" fill="#D97706"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="25" letter-spacing="1" fill="#252525">PR</text>
+  <path d="M18 49 Q32 54 46 49" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round"/>
+</svg>
